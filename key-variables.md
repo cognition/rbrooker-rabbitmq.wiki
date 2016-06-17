@@ -1,31 +1,32 @@
 # Key Config
 
-### Choose your Ports *
+#### Choose your Ports
+```
 AMQP_TCP_PORT "5672"
+```
 
-
-### Choose your Plugins
+#### Choose your Plugins
+```
 MASTER     1
 FEDERATION 1
 SHOVEL     0
-
+```
 
 ### Choose your Authorisation 
-(so you can use it)    [[key variables#Comments]]
-
+(so you can use it)    [[key-variables#comments]]
+```
 USER                 "admin"
 PASSWORD             "admin"
 DEFAULT_USER_TAG     "['administrator']"
 DEFAULT_VHOST        "/"
-
+```
 Log Details
-
+```
 LOG_LEVEL "{connection,error},{channel,warning},{federation,warning}"
-Erlang Kernel
-
+```
 
 OpenSSL Support
-
+```
 SSL "true"
 SSL_TCP_PORT "5671"
 
@@ -34,6 +35,8 @@ FAIL_IF_NO_PEER_CERT "true"
 CACERTFILE "/server/cacert.pem"
 CERTFILE "/server/cert.pem"
 KEYFILE "/server/key.pem"
+```
+
 This Container Flags
 
 

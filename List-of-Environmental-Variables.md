@@ -1,7 +1,10 @@
 # List of ALL Environmental Variables
 
-that can be altered with ``` -e VAR="your_value" ```
+All variables below can altered with ``` -e VAR="your_value" ``` at ```docker run``` 
 For a list of the most important variables see [[here|key variables]]
+
+For details on each of these configurations values please refer to the [official documentation](http://www.rabbitmq.com/configure.html). Be aware that altering some of these values, can cause the container to not function properly or as commonly expected, or at all. Although feel free to use this container as a sandbox for experimentation, and tinkering. 
+
 
 ### Key Config 
 ```bash
@@ -31,9 +34,9 @@ INITIAL_MAX_FRAME="4096"
 MEM_MONITOR_INTERVAL="2500"
 VM_MEM_HIGHT_WATERMARK="0.5"
 VM_MEM_HIGHT_WATERMARK_PAGING_RATIO="0.6"
-
-### Log Details
-
+```
+### Log Levels
+```bash 
 LOG_LEVEL="{connection,error},{channel,warning},{federation,warning}"
 ```
 ### Erlang Kernel
@@ -57,7 +60,7 @@ CACERTFILE="/server/cacert.pem"
 CERTFILE="/server/cert.pem"
 KEYFILE="/server/key.pem"
 ```
-### This Container Flags
+### Custom Flags
 ```bash
 MASTER=1
 FEDERATION=1

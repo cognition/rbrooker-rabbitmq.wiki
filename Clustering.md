@@ -12,7 +12,7 @@ SLAVE_3_NAME="s3"
 
 
 echo "Start up the Master" 
-
+docker run -it --name $MASTER_NAME 
 
 
 

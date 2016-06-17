@@ -12,17 +12,18 @@ docker run -v my-docker-volume:/some_directory_on_container/ \
 ```
 copy in the your data onto the volume
 ```bash
-docker cp localDir/* myvolume-container:/some_directory_on_container/ 
+docker cp localDir/ myvolume-container:/some_directory_on_container/ 
 ```
 locate where is lives on your disk 
 ```bash
 docker volume inspect myvolume-container | grep Mountpoint
 ```
 
-From the information found in the above -- most likely similar
+You can check that all the files you copied, are on the volume. 
 ```bash
 sudo ls /var/lib/docker/volumes/my-docker-volume/_data/
 ```
+_the path above is most likely the same as yours (unless you installed different)_
 
 
 #### Sample Output
@@ -37,6 +38,13 @@ local               my-docker-volume
 CONTAINER ID     IMAGE     COMMAND    CREATED         STATUS              PORTS       NAMES
 9e0ca7f8f780    busybox     "sh"  11 seconds ago  Exited (0) 9 seconds ago      myvolume-container
 
-
+[
+    {
+        "Name": "my-docker-volume",
+        "Driver": "local",
+        "Mountpoint": "/var/lib/docker/volumes/my-docker-volume/_data",
+        "Labels": {}
+    }
+]
 
 ```

@@ -81,3 +81,8 @@ this way all your vhosts, users, policies, etc.. will be there on start up.
 +  CLUSTER_NODE     "rabbit@${other_host_name}"
 +  CLUSTER_PARTITION_HANDLING     "autoheal"
 +  NODE_TYPE     "disc"
+
+
+
+
+[back to home|Home]

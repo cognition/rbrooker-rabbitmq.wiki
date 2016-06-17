@@ -5,9 +5,9 @@ AMQP_TCP_PORT "5672"
 
 
 ### Choose your Plugins
-MASTER 1
+MASTER     1
 FEDERATION 1
-SHOVEL 0
+SHOVEL     0
 
 
 ### Choose your Authorisation 

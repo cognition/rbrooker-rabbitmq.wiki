@@ -4,7 +4,7 @@
 ```bash
 docker volume create --name my-docker-volume 
 ```
-to see it listed among all the other volumes [see below for sample output](setting-up-a-volume#sample-ouput)
+to see it listed among all the other volumes (for a sample output [see below](setting-up-a-volume#sample-ouput) )
 ```bash
 docker volume ls 
 docker run -v my-docker-volume:/some_directory_on_container/ \

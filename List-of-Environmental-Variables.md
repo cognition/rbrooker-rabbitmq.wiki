@@ -72,14 +72,12 @@ MANAGEMENT_IP="0.0.0.0"
 MANAGEMENT_PORT="15672"
 HTTP_ACCESS_LOG_PATH="/logs/access.log"
 ```
-This Var is IMPORTANT you attach a Volume or Bind Directory 
-that holds a copy of your exported configurations from the Management console, 
-this way all your vhosts, users, policies, etc.. will be there on start up. 
+_If you use this variable you **must** attach a [Volume](Setting up a Volume) or Bind to a Directory that holds a copy of your exported configurations from the Management console._
 ```bash
 LOAD_DEFINITIONS="/custom_configs/schema.json"
 ```
 
-### Cluster Sepcific Variables
+### Cluster Specific Variables
 ```bash
 CLUSTER_AGENT=1
 CLUSTER_NODE_NAME="'rabbit@node1','rabbit@node2','rabbit@node3','rabbit@node0'"

@@ -6,7 +6,6 @@ I have populated the defaults with values, that I have either figured out in my 
 ** I thank all RabbitMQ Bloggers, I have learn much from all of you. ** 
 
 List of Environmental Variables you are able to adjust to your liking. 
-
-
+[[List-of-Environmental-Variables]]
 
 

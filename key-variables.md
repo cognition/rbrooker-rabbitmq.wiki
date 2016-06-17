@@ -10,8 +10,8 @@ FEDERATION 1
 SHOVEL 0
 
 
-### Choose your Authorisation [[More|key-variables#comments]]
-(so you can use it) 
+### Choose your Authorisation 
+(so you can use it) [[More|comments#key-variables]]
 USER                 "admin"
 PASSWORD             "admin"
 DEFAULT_USER_TAG     "['administrator']"
@@ -52,6 +52,10 @@ CLUSTER_AGENT 1
 CLUSTER_NODE_NAMES "'rabbit@node1','rabbit@node2','rabbit@node3','rabbit@node0'"
 CLUSTER_NODE "rabbit@${other_host_name}"
 CLUSTER_PARTITION_HANDLING "autoheal"
+
+### Comments 
+
+I changed the default authorisation from _'guest'_ -> _'admin'_ purely due to a personal preference, and continuity across all my containers, for testing and usability or _just because I'm lazy and only want to remember one word for everything_
 
 #### IP
 The IP binding isn't listed here, since as a container, and you will want access to the container beyond the container therefore its left as 0.0.0.0. -- albeit available iff you have some specific need. 

@@ -1,16 +1,17 @@
 # List of ALL Environmental Variables
-#### that can be altered with  -e VAR="your_value" 
 
+that can be altered with ``` -e VAR="your_value" ```
+For a list of the most important variables see [[here|key variables]]
 
-
-Here is a List of the most important variables
 
 
 ### Key Config 
+
 +  AMQP_IP_LISTEN     "0.0.0.0"
 +  AMQP_TCP_PORT     "5672"
 
 ### Authorisation
+
 +  USER     "admin"
 +  PASSWORD     "admin"
 +  DEFAULT_USER_TAG     "['administrator']"
@@ -20,6 +21,7 @@ Here is a List of the most important variables
 
 
 ### Configuration 
+
 +  CHANNEL_MAX     "128"
 +  DISK_FREE_LIMIT_MEM_RELATIVE     "1.0"
 +  FRAME_MAX     "131072"
@@ -36,11 +38,13 @@ Here is a List of the most important variables
 +  LOG_LEVEL     "{connection,error},{channel,warning},{federation,warning}"
 
 ### Erlang Kernel
+
 +  NET_TICKTIME     "120"
 +  ERLANG_KERNEL_PORT_MAX     "440010"
 +  ERLANG_KERNEL_PORT_MIN     "440001"
 
 ### OpenSSL Support
+
 +  SSL     "true"
 +  SSL_AMQP_IP_LISTEN     "0.0.0.0"
 +  SSL_TCP_PORT     "5671"
@@ -59,9 +63,8 @@ Here is a List of the most important variables
 +  FEDERATION     1
 +  SHOVEL     0
 
-
-
 ### Management Plugin 
+
 +  MANAGEMENT_IP     "0.0.0.0"
 +  MANAGEMENT_PORT     "15672"
 +  HTTP_ACCESS_LOG_PATH     "/logs/access.log"
@@ -74,7 +77,7 @@ this way all your vhosts, users, policies, etc.. will be there on start up.
 
 
 ### Cluster Sepcific Variables
-        some are from the rabbitmq.config and some are specific to this project
+
 +  CLUSTER_AGENT     1
 +  CLUSTER_NODE_NAMES     "'rabbit@node1','rabbit@node2','rabbit@node3','rabbit@node0'"
 +  CLUSTER_KEEPALIVE_INTERVAL     "10000"
@@ -85,4 +88,4 @@ this way all your vhosts, users, policies, etc.. will be there on start up.
 
 
 
-[back to home|Home]
+[[back to home|Home]]

@@ -1,53 +1,59 @@
 # List of Environmental Variables
 
-
+## Key Config 
 +  AMQP_IP_LISTEN="0.0.0.0"
-
 +  AMQP_TCP_PORT="5672"
-+  AUTH_BACKENDS="[rabbit_auth_backend_internal,rabbitmq_auth_mechanism_ssl]"
-+  AUTH_MECHANISMS="['PLAIN','AMQPLAIN','EXTERNAL']"
-+  CACERTFILE="/server/cacert.pem"
-+  CERTFILE="/server/cert.pem"
-+  CHANNEL_MAX="128"
-+  CLUSTER_KEEPALIVE_INTERVAL="10000"
-+  CLUSTER_NODE="rabbit@${other_host_name}"
-+  CLUSTER_PARTITION_HANDLING="autoheal"
+
+### Authorisation
++  USER="admin"
++  PASSWORD="admin"
 +  DEFAULT_USER_TAG="['administrator']"
 +  DEFAULT_VHOST="/"
++  AUTH_BACKENDS="[rabbit_auth_backend_internal,rabbitmq_auth_mechanism_ssl]"
++  AUTH_MECHANISMS="['PLAIN','AMQPLAIN','EXTERNAL']"
+
+
+## Configuration 
++  CHANNEL_MAX="128"
 +  DISK_FREE_LIMIT_MEM_RELATIVE="1.0"
-+  ERLANG_KERNEL_PORT_MAX="440010"
-+  ERLANG_KERNEL_PORT_MIN="440001"
-+  EXPIRES="36000"
-+  FAIL_IF_NO_PEER_CERT="true"
 +  FRAME_MAX="131072"
 +  HANDSHAKE_TIMEOUT="10000"
 +  HEARTBEAT="600"
-+  HTTP_ACCESS_LOG_PATH="/logs/access.log"
-+  INITIAL_MAX_FRAME="4096"
-+  KEYFILE="/server/key.pem"
-+  LOAD_DEFINITIONS="/custom_configs/schema.json"
-+  LOG_LEVEL="{connection,error},{channel,warning},{federation,warning}"
-+  MANAGEMENT_IP="0.0.0.0"
-+  MANAGEMENT_PORT="15672"
-+  MEM_MONITOR_INTERVAL="2500"
-+  MESSAGE_TTL="36000"
-+  NET_TICKTIME="120"
-+  NODE_TYPE="disc"
 +  NUM_SSL_ACCEPTORS="1"
 +  NUM_TCP_ACCEPTORS="10"
-+  PASSWORD="admin"
-+  REVERSE_DNS_LOOKUPS="false"
-+  SSL="true"
-+  SSL_AMQP_IP_LISTEN="0.0.0.0"
-+  SSL_CERT_LOGIN_FROM="common_name"
-+  SSL_CIPHER="[{rsa,aes_256_cbc,sha256}]"
-+  SSL_HANDSHAKE_TIMEOUT="5000"
-+  SSL_TCP_PORT="5671"
-+  SSL_VERSION="['tlsv1.2']"
-+  USER="admin"
++  INITIAL_MAX_FRAME="4096"
++  MEM_MONITOR_INTERVAL="2500"
 +  VM_MEM_HIGHT_WATERMARK="0.5"
 +  VM_MEM_HIGHT_WATERMARK_PAGING_RATIO="0.6"
 
+## Log Details
++  LOG_LEVEL="{connection,error},{channel,warning},{federation,warning}"
+
+## Erlang Kernel
++  NET_TICKTIME="120"
++  ERLANG_KERNEL_PORT_MAX="440010"
++  ERLANG_KERNEL_PORT_MIN="440001"
+
+## OpenSSL Support
++  SSL="true"
++  SSL_AMQP_IP_LISTEN="0.0.0.0"
++  SSL_TCP_PORT="5671"
++  SSL_CERT_LOGIN_FROM="common_name"
++  SSL_CIPHER="[{rsa,aes_256_cbc,sha256}]"
++  SSL_HANDSHAKE_TIMEOUT="5000"
++  SSL_VERSION="['tlsv1.2']"
++  REVERSE_DNS_LOOKUPS="false"
++  FAIL_IF_NO_PEER_CERT="true"
++  CACERTFILE="/server/cacert.pem"
++  CERTFILE="/server/cert.pem"
++  KEYFILE="/server/key.pem"
+
+
+## Management Plugin 
++  MANAGEMENT_IP="0.0.0.0"
++  MANAGEMENT_PORT="15672"
++  LOAD_DEFINITIONS="/custom_configs/schema.json"
++  HTTP_ACCESS_LOG_PATH="/logs/access.log"
 
 ## This Container Flags
 +  MASTER=1
@@ -59,3 +65,7 @@
         some are from the rabbitmq.config and some are specific to this project
 +  CLUSTER_AGENT=1
 +  CLUSTER_NODE_NAMES="'rabbit@node1','rabbit@node2','rabbit@node3','rabbit@node0'"
++  CLUSTER_KEEPALIVE_INTERVAL="10000"
++  CLUSTER_NODE="rabbit@${other_host_name}"
++  CLUSTER_PARTITION_HANDLING="autoheal"
++  NODE_TYPE="disc"

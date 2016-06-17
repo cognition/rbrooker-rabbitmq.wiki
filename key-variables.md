@@ -13,7 +13,7 @@ SHOVEL     0
 ```
 
 ### Choose your Authorisation 
-(so you can use it)    [[key-variables#comments]]
+[(so you can use it)](key-variables#comments)
 ```
 USER                 "admin"
 PASSWORD             "admin"

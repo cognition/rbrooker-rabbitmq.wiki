@@ -56,6 +56,6 @@ CLUSTER_PARTITION_HANDLING="autoheal"
 
 I changed the default authorisation from _'guest'_ -> _'admin'_ purely due to a personal preference, and continuity across all my containers, for testing and usability or _just because I'm lazy and only want to remember one word for everything_
 
-#### IP
+#### Missing IPs
 The IP binding isn't listed here, since as a container, and you will want access to the container beyond the container therefore its left as 0.0.0.0. -- albeit available iff you have some specific need. 
 

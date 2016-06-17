@@ -1,6 +1,6 @@
 Below are the most commonly altered configuration flags.
 
-#### [Choose your Ports](key-variables#ip)
+#### [Choose your Ports](key-variables#Missing IPs)
 ```bash
 AMQP_TCP_PORT="5672"
 SSL_TCP_PORT="5671"

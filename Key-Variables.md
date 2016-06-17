@@ -45,7 +45,8 @@ HTTP_ACCESS_LOG_PATH="/logs/access.log"
 ```
 _If you use this variable you **must** attach a [Volume](Setting up a Volume) or Bind to a Directory that holds a copy of your exported configurations from the Management console._
 ```bash
-LOAD_DEFINITIONS="/custom_configs/schema.json"
+DEFAULT => LOAD_DEFINITIONS="nil"   
+USAGE   => LOAD_DEFINITIONS="/custom_configs/schema.json"
 ```
 This will allow you to import your management console configurations with all your vhosts, users, policies, etc.. and be there on start up. 
 

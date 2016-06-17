@@ -15,5 +15,5 @@ cp ../my-server-key.pem server/key.pem
 docker build -t my-rabbitmq:0 -t my-rabbitmq . 
 ```
 
-
+[TO FINISH]
 /server/cacert.pem /server/cert.pem /server/key.pem

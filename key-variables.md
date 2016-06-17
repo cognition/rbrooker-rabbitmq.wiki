@@ -11,7 +11,7 @@ SHOVEL 0
 
 
 ### Choose your Authorisation 
-(so you can use it) [[More|comments#key-variables]]
+(so you can use it) [[#Comments]]
 USER                 "admin"
 PASSWORD             "admin"
 DEFAULT_USER_TAG     "['administrator']"

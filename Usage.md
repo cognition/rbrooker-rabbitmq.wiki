@@ -9,6 +9,13 @@ docker run -d -it \
     -e SSL=0 \
     rbrooker/rabbitmq:latest
 ```
+see it work
+```bash
+user@localhost:~$curl 0.0.0.0:5672 
+AMQP
+```
+open you browser to http://0.0.0.0:15672/ 
+
 
 
 

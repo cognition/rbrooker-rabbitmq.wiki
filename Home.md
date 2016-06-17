@@ -8,8 +8,8 @@ I have populated the variables with defaults values, some I left alone, whereas 
 * Basic [[Usage]]
 * [[Advanced Usage]]
 * [[Clustering ]]
-* [Key Variables][key-variables]
-* [Full List of Environment Variables][List-of-Environmental-Variables]
+* [Key Variables|key-variables]
+* [Full List of Environment Variables|List-of-Environmental-Variables]
 
 
 

@@ -47,7 +47,7 @@ ERLANG_KERNEL_PORT_MIN="440001"
 ```
 ### OpenSSL Support
 ```bash
-SSL="true"
+SSL="false"
 SSL_AMQP_IP_LISTEN="0.0.0.0"
 SSL_TCP_PORT="5671"
 SSL_CERT_LOGIN_FROM="common_name"
@@ -80,13 +80,11 @@ LOAD_DEFINITIONS="/custom_configs/schema.json"
 ### Cluster Specific Variables
 ```bash
 CLUSTER_AGENT=1
-CLUSTER_NODE_NAME="'rabbit@node1','rabbit@node2','rabbit@node3','rabbit@node0'"
+MASTER_NAME="master"
 CLUSTER_KEEPALIVE_INTERVAL="10000"
-CLUSTER_NODE="rabbit@${other_host_name}"
 CLUSTER_PARTITION_HANDLING="autoheal"
 NODE_TYPE="disc"
 ```
-
 
 
 [[back to home|Home]]

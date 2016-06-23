@@ -9,13 +9,12 @@ docker run -d -it \
    --volume /opt/rabbit/management_logs:/logs \
    --hostname=bunny.hop  \
    --name=rabbit  \
-   -p 5672:5672 -p 8080:8080 -p 5671:5671 \ 
-   -e SSL=1 \
+   -p 5672:5672 -p 8080:15672 -p 5671:5671 \ 
+   -e SSL="true" \
    -e FEDERATION=1 \
    -e SHOVEL=1 \
    -e USER="buggs" \
    -e PASSWORD="carrot" \
-   -e MANAGEMENT_PORT="8080" \
    -e HTTP_ACCESS_LOG_PATH="/logs" \
    -e CACERTFILE="/server/ca_bunny_cert.pem" \
    -e CERTFILE="/server/bunny_cert.pem" \

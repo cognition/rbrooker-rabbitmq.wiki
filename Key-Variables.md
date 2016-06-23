@@ -39,10 +39,13 @@ KEYFILE="/server/key.pem"
 
 #### Management Plugin
 
+In most cases there is no need to alter these, since you can map the management port to something else, for example:  
+```-p host_port:container_port``` ==> ``` -p 8080:15672```
 ```bash
 MANAGEMENT_PORT="15672"
 HTTP_ACCESS_LOG_PATH="/logs/access.log"
 ```
+#### Loading Custom Configuration -- vhosts/users/policies/.. 
 _If you use this variable you **must** attach a [Volume](Setting up a Volume) or Bind to a Directory that holds a copy of your exported configurations from the Management console._
 ```bash
 DEFAULT => LOAD_DEFINITIONS="nil"   
@@ -51,10 +54,11 @@ USAGE   => LOAD_DEFINITIONS="/custom_configs/schema.json"
 This will allow you to import your management console configurations with all your vhosts, users, policies, etc.. and be there on start up. 
 
 #### Cluster Specific Variables
+These values are only needed to use if you are adding a slave node. You will also need to use the ```--link``` Docker flag. 
 ```bash
 CLUSTER_AGENT=1
-CLUSTER_NODE_NAMES="'rabbit@node1','rabbit@node2','rabbit@node3','rabbit@node0'"
-CLUSTER_NODE="rabbit@${other_host_name}"
+MASTER_NODE="master"
+NODE_TYPE="disc"
 CLUSTER_PARTITION_HANDLING="autoheal"
 ```
 ### Comments 
